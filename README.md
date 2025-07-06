@@ -1,10 +1,10 @@
 
 <div>
   <H1 align="center">
-  Hello World! <img height="30"src="https://emojigraph.org/media/facebook/globe-showing-europe-africa_1f30d.png" alt="Bandeira do Brasil"/><br>
+  Hello World!<br>
   </H1>
   <H3 align="justify">
-  Hi there! <img height="20"src="https://emojigraph.org/media/apple/waving-hand-light-skin-tone_1f44b-1f3fb.png"> I'm Adiel Trani a 20-year-old Fullstack Developer from Goiás, Brazil! <img height="30" align="center" src="https://emojigraph.org/media/apple/flag-brazil_1f1e7-1f1f7.png" alt="Bandeira do Brasil"/><br></H3> 
+  Hi there! <br></H3> 
   <H3 align="justify">I began my tech journey with a technical Informatics course at IFGO and am now studying Computer Engineering at Unicesumar. Always eager to learn more!</H3>
 
   
